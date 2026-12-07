@@ -1,6 +1,6 @@
 {
  "note": "Rotação da busca semanal de prospects. 'next' = índice do próximo bairro. Atualizado pela tarefa agendada.",
- "next": 4,
+ "next": 5,
  "areas": [
   "Ixelles",
   "Anderlecht (Cureghem)",
@@ -49,6 +49,11 @@
    "area": "Saint-Josse",
    "date": "2026-11-30",
    "added": 59
+  },
+  {
+   "area": "Etterbeek",
+   "date": "2026-12-07",
+   "added": 54
   }
  ]
 }
