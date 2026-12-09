@@ -21,6 +21,8 @@ const T = {
   belle:      { bg: '#F1D9DE', bg2: '#E9C4CC', ink: '#3F2C25', soft: '#6A4E42', acc: '#B0846C', btn: '#3F2C25', btnInk: '#F3E8DC', display: "'G'", dw: 400, up: false, track: '-.02em', em: "'G'", emStyle: 'normal' },
   marcola:    { bg: '#0A0A0A', bg2: '#1b1f0a', ink: '#F4F4F2', soft: '#B9B9B4', acc: '#D4FF3A', btn: '#D4FF3A', btnInk: '#0A0A0A', display: "'A'", dw: 900, stretch: '68%', up: true, track: '-.01em', em: "'IS'", emStyle: 'italic' },
   agito:      { bg: '#1a0f0d', bg2: '#7a1d17', ink: '#FFFFFF', soft: '#E8D6D2', acc: '#E2483D', btn: '#E2483D', btnInk: '#fff', display: "'U'", dw: 800, up: false, track: '-.04em', em: "'U'", emStyle: 'normal' },
+  carolina:   { bg: '#F7EBEE', bg2: '#EFD3DA', ink: '#3B2028', soft: '#6B4A53', acc: '#7A2A44', btn: '#7A2A44', btnInk: '#FFF', display: "'N'", dw: 300, up: false, track: '-.02em', em: "'NI'", emStyle: 'italic', body: ['hanken-grotesk-latin-400-normal.woff2', 'hanken-grotesk-latin-600-normal.woff2'] },
+  dkrenov:    { bg: '#F4F2EE', bg2: '#ffe2d4', ink: '#1B1D20', soft: '#2D3035', acc: '#FE4B01', btn: '#FE4B01', btnInk: '#FFF', display: "'A'", dw: 800, stretch: '100%', up: false, track: '-.03em', em: "'A'", emStyle: 'normal' },
   'drt-lime': { bg: '#D4FF3A', bg2: '#c4ef2a', ink: '#0A0A0A', soft: '#1f1f1f', acc: '#1D44D6', btn: '#0A0A0A', btnInk: '#D4FF3A', display: "'A'", dw: 900, stretch: '62%', up: true, track: '-.01em', em: "'A'", emStyle: 'normal' },
   'drt-blue': { bg: '#1D44D6', bg2: '#2f57f0', ink: '#FFFFFF', soft: '#DCE3FF', acc: '#D4FF3A', btn: '#D4FF3A', btnInk: '#0A0A0A', display: "'A'", dw: 900, stretch: '62%', up: true, track: '-.01em', em: "'A'", emStyle: 'normal' },
   'drt-paper':{ bg: '#F6F7F7', bg2: '#e6e9ea', ink: '#0B1A21', soft: '#3b5664', acc: '#1D44D6', btn: '#0B1A21', btnInk: '#F6F7F7', display: "'A'", dw: 900, stretch: '62%', up: true, track: '-.01em', em: "'A'", emStyle: 'normal' },
@@ -31,9 +33,11 @@ function css(t) { return `
 @font-face{font-family:G;src:url(${FD}gloock.woff2)}
 @font-face{font-family:U;src:url(${FD}unbounded.woff2);font-weight:200 900}
 @font-face{font-family:IS;src:url(${FD}instrument-serif-italic.woff);font-style:italic}
+@font-face{font-family:N;src:url(${FD}noto-300.woff2);font-weight:300}
+@font-face{font-family:NI;src:url(${FD}noto-300-italic.woff2);font-weight:300;font-style:italic}
 @font-face{font-family:M;src:url(${FD}jetbrains-mono.woff2);font-weight:100 800}
-@font-face{font-family:B;src:url(${FD}${t.display === "'G'" ? 'manrope-latin-400-normal.woff2' : t.display === "'U'" ? 'instrument-sans.woff2' : 'archivo.woff2'});font-weight:400}
-@font-face{font-family:B;src:url(${FD}${t.display === "'G'" ? 'manrope-latin-600-normal.woff2' : t.display === "'U'" ? 'instrument-sans.woff2' : 'archivo.woff2'});font-weight:700}
+@font-face{font-family:B;src:url(${FD}${t.body ? t.body[0] : t.display === "'G'" ? 'manrope-latin-400-normal.woff2' : t.display === "'U'" ? 'instrument-sans.woff2' : 'archivo.woff2'});font-weight:400}
+@font-face{font-family:B;src:url(${FD}${t.body ? t.body[1] : t.display === "'G'" ? 'manrope-latin-600-normal.woff2' : t.display === "'U'" ? 'instrument-sans.woff2' : 'archivo.woff2'});font-weight:700}
 *{margin:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden}
 body{background:${t.bg};color:${t.ink};font-family:B,A;position:relative;-webkit-font-smoothing:antialiased}
@@ -42,7 +46,7 @@ body{background:${t.bg};color:${t.ink};font-family:B,A;position:relative;-webkit
 .brand{position:absolute;z-index:5;left:72px;bottom:60px;font:700 21px/1 M;letter-spacing:.22em;color:${t.ink};opacity:.85}
 .pg{position:absolute;z-index:5;right:72px;bottom:60px;font:600 21px/1 M;letter-spacing:.12em;color:${t.ink};opacity:.55}
 h1{font-family:${t.display};font-weight:${t.dw};font-stretch:${t.stretch || '100%'};letter-spacing:${t.track};line-height:${t.up ? .88 : 1};${t.up ? 'text-transform:uppercase;' : ''}color:${t.ink}}
-h1 em{font-family:${t.em};font-style:${t.emStyle};color:${t.acc};text-transform:none;font-weight:${t.em === "'IS'" ? 400 : t.dw};letter-spacing:${t.em === "'IS'" ? '-.01em' : t.track}}
+h1 em{font-family:${t.em};font-style:${t.emStyle};color:${t.acc};text-transform:none;font-weight:${t.em === "'IS'" ? 400 : t.em === "'NI'" ? 300 : t.dw};letter-spacing:${t.em === "'IS'" ? '-.01em' : t.track}}
 .txt{font:400 34px/1.38 B;color:${t.soft}} .txt b{color:${t.ink};font-weight:700} .txt em{font-style:normal;color:${t.acc};font-weight:700}
 .pill{display:inline-flex;align-items:center;gap:14px;background:${t.btn};color:${t.btnInk};border-radius:80px;padding:24px 36px;font:700 28px/1 B}
 .phone{position:absolute;background:#0d0d0d;border-radius:78px;padding:17px;box-shadow:0 70px 140px rgba(0,0,0,.38),0 0 0 2px rgba(255,255,255,.06) inset}

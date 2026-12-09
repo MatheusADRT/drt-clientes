@@ -1,14 +1,14 @@
 {
 "date": "2026-12-09T18:55:00",
 "theme": "drt-paper",
-"caption": "Création de site à Bruxelles : 4 commerces de Saint-Gilles, 4 outils sur mesure. ✨\n\nUn restaurant de sushi, un barbier, une boutique de fête et un institut de beauté. Chacun a un site à son image, pensé pour faire venir ses clients.\n\nLequel ressemble le plus à votre commerce ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #commercelocal #commercebruxelles #siteinternet #creationsiteweb #sitewebbruxelles #entrepreneurbelge #petitcommerce #drtcreation",
+"caption": "Création de site à Bruxelles : 6 commerces, 6 outils sur mesure. ✨\n\nUn restaurant de sushi, un barbier, un institut de beauté, un cabinet d’épilation laser, une entreprise de toiture et une boutique de fête. Chacun a un site à son image, pensé pour faire venir ses clients.\n\nLequel ressemble le plus à votre commerce ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #commercelocal #commercebruxelles #siteinternet #creationsiteweb #sitewebbruxelles #entrepreneurbelge #petitcommerce #drtcreation",
 "slides": [
 {
 "kind": "hook",
-"kicker": "Projets · Saint-Gilles",
+"kicker": "Projets · Bruxelles",
 "title": "Ils ont choisi",
 "em": "leur propre site.",
-"sub": "Quatre commerces de Saint-Gilles. **Glissez pour voir.**",
+"sub": "Six commerces de Bruxelles. **Glissez pour voir.**",
 "shot": "shots/belle/m-home.png",
 "tilt": 6
 },
@@ -35,6 +35,22 @@
 "title": "« Ouvert » en direct.",
 "text": "Neuf soins, réservation sur **Planity** et **WhatsApp**.",
 "shot": "shots/belle/m-infos.png"
+},
+{
+"kind": "phone",
+"theme": "carolina",
+"kicker": "Carolina · épilation laser",
+"title": "Une page par quartier.",
+"text": "Saint-Gilles, Ixelles, Uccle… pour ressortir sur **Google** près de chez soi.",
+"shot": "shots/carolina/m-saint-gilles.png"
+},
+{
+"kind": "phone",
+"theme": "dkrenov",
+"kicker": "DK Renov Concept · toiture",
+"title": "Le devis en un geste.",
+"text": "Toiture et rénovation à Bruxelles : **appel, WhatsApp ou devis** depuis chaque page.",
+"shot": "shots/dkrenov/m-home.png"
 },
 {
 "kind": "number",

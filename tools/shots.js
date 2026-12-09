@@ -7,6 +7,8 @@ const SITES = {
              init: () => { try { localStorage.setItem('bs-consent', JSON.stringify({v:1,at:Date.now(),analytics:false})); localStorage.setItem('bs-lang','fr'); } catch (e) {} }, hide: ['.ck'] },
   marcola: { url: 'http://localhost:8771', lang: 'fr', pages: [['home','/fr/',null],['como','/fr/','#como'],['servicos','/fr/','#servicos'],['equipe','/fr/','#equipe'],['avaliacoes','/fr/','#avaliacoes'],['onde','/fr/','#onde'],['baixar','/fr/','#baixar']], hide: ['#privacy','.cookie','[class*=cookie]'] },
   'marcola-app': { url: 'http://localhost:8790', lang: 'fr', pages: [['home','/?lang=fr',null]], init: () => { try { localStorage.setItem('lang','fr'); localStorage.setItem('mb-lang','fr'); } catch (e) {} }, hide: [] },
+  dkrenov: { url: 'http://localhost:8772', lang: 'fr', pages: [['home','/',null],['services','/','#services'],['histoire','/','#histoire'],['contact','/','#contact']], init: () => { try { localStorage.setItem('dk-lang','fr'); } catch (e) {} }, hide: ['[class*=cookie]','[id*=cookie]','[class*=consent]'] },
+  carolina: { url: 'http://localhost:8773', lang: 'fr', pages: [['home','/',null],['zones','/','#zones'],['avis','/','#avis'],['contact','/','#contact'],['saint-gilles','/epilation-laser-saint-gilles/',null]], init: () => { try { localStorage.setItem('lang','fr'); } catch (e) {} }, hide: ['#ckBanner','.ckb'] },
   agito:   { url: 'http://localhost:8770', lang: 'fr', pages: [['home','/fr',null],['menu','/fr','#menu'],['sobre','/fr','#sobre'],['visite','/fr','#visite']], hide: ['#agConsent','#closed','#scrim','.cart-btn'], time: '2026-12-10T19:30:00+01:00' },
 };
 (async () => {
