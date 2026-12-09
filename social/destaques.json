@@ -1,0 +1,130 @@
+{
+"items": [
+{
+"kind": "cover",
+"file": "capa-projets",
+"theme": "blue",
+"icon": "6",
+"name": "Projets"
+},
+{
+"kind": "cover",
+"file": "capa-etapes",
+"theme": "lime",
+"icon": "1→5",
+"size": 230,
+"name": "Étapes"
+},
+{
+"kind": "cover",
+"file": "capa-contact",
+"theme": "paper",
+"icon": "@",
+"name": "Contact"
+},
+{
+"kind": "story",
+"file": "projets-1",
+"theme": "blue",
+"kicker": "Projets · Bruxelles",
+"title": "6 commerces,",
+"em": "6 sites sur mesure.",
+"size": 140,
+"text": "Restaurant, barbier, institut, épilation laser, toiture, boutique de fête. **Touchez pour voir →**",
+"textTop": 760
+},
+{
+"kind": "story",
+"file": "projets-2",
+"theme": "agito",
+"kicker": "Agito Sushi · restaurant",
+"title": "0 % de",
+"em": "commission.",
+"text": "Les clients commandent sur le site du restaurant, **pas sur une plateforme**.",
+"shot": "shots/agito/m-home.png"
+},
+{
+"kind": "story",
+"file": "projets-3",
+"theme": "marcola",
+"kicker": "Marcola · barbier",
+"title": "Réserver en",
+"em": "une minute.",
+"text": "Un site et une app sur l’**App Store** et **Google Play**.",
+"shot": "shots/marcola/m-home.png"
+},
+{
+"kind": "story",
+"file": "projets-4",
+"theme": "belle",
+"kicker": "Belle Studio · institut",
+"title": "Elle réserve.",
+"em": "Même à 23 h.",
+"text": "Réservation en ligne **24 h/24** sur Planity, et WhatsApp en un geste.",
+"shot": "shots/belle/m-home.png"
+},
+{
+"kind": "story",
+"file": "projets-5",
+"theme": "carolina",
+"kicker": "Carolina · épilation laser",
+"title": "Une page",
+"em": "par quartier.",
+"text": "Pour ressortir sur **Google** près de chez soi.",
+"shot": "shots/carolina/m-saint-gilles.png"
+},
+{
+"kind": "story",
+"file": "projets-6",
+"theme": "dkrenov",
+"kicker": "DK Renov Concept · toiture",
+"title": "Le devis",
+"em": "en un geste.",
+"text": "Appel, **WhatsApp** ou devis depuis chaque page.",
+"shot": "shots/dkrenov/m-home.png"
+},
+{
+"kind": "story",
+"file": "etapes-1",
+"theme": "lime",
+"kicker": "Comment ça marche",
+"title": "Votre site",
+"em": "en 5 étapes.",
+"size": 170,
+"list": [
+[
+"Un questionnaire de 10 minutes",
+"Depuis votre téléphone."
+],
+[
+"Un appel de 20 minutes",
+"Pour comprendre votre commerce."
+],
+[
+"Une proposition sous 48 h",
+"Claire, avec ou sans apport."
+],
+[
+"Une maquette à valider",
+"Avant de construire."
+],
+[
+"La mise en ligne",
+"Et un espace client pour tout suivre."
+]
+],
+"listTop": 640
+},
+{
+"kind": "story",
+"file": "contact-1",
+"theme": "paper",
+"kicker": "Parlons de votre commerce",
+"title": "Écrivez-moi",
+"em": "« SITE ».",
+"size": 170,
+"text": "Ici en message, ou en commentaire sous un post. Je regarde votre présence en ligne et je vous réponds **personnellement**.<br><br>**drtcreation.com**<br>Le questionnaire de 10 minutes : **drtcreation.com/briefing**",
+"textTop": 680
+}
+]
+}
