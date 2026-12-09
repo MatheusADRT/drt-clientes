@@ -1,0 +1,49 @@
+{
+"date": "2026-12-09T19:00:00",
+"theme": "drt-lime",
+"caption": "Créer le site de votre commerce : comment ça se passe, étape par étape. 🛠️\n\nPas de jargon, pas de surprise. Un questionnaire, un appel, une proposition claire sous 48 h, une maquette à valider, puis la mise en ligne.\n\nQu’est-ce qui vous bloque le plus pour vous lancer ? 👇\n\n📌 Enregistrez pour le jour où vous vous lancez.\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #commercelocal #commercebruxelles #siteinternet #creationsiteweb #sitewebbruxelles #entrepreneurbelge #petitcommerce #drtcreation",
+"slides": [
+{
+"kind": "poster",
+"kicker": "Comment ça marche",
+"title": "Votre site en 5 étapes.",
+"size": 205,
+"sub": "Sans jargon, sans surprise.",
+"sticker": "GLISSEZ<br>→"
+},
+{
+"kind": "list",
+"kicker": "Étapes 1 à 4",
+"title": "Avant de construire.",
+"items": [
+[
+"Un questionnaire de 10 minutes",
+"Depuis votre téléphone."
+],
+[
+"Un appel de 20 minutes",
+"Pour bien comprendre votre commerce."
+],
+[
+"Une proposition claire",
+"Avec ou sans apport."
+],
+[
+"Une maquette à valider",
+"Vous voyez le site avant qu’il soit fait."
+]
+]
+},
+{
+"kind": "number",
+"kicker": "Et ensuite",
+"num": "48",
+"unit": " h",
+"label": "pour recevoir votre proposition.",
+"sub": "Puis la mise en ligne, et un **espace client** pour suivre vos visites et vos demandes."
+},
+{
+"kind": "cta"
+}
+]
+}

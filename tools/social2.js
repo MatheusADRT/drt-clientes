@@ -11,7 +11,7 @@
 //  duo     {kicker, title, text, shots:[a,b]}      duas telas lado a lado
 //  desktop {kicker, title, text, shot}             tela de computador (prints d-*.png)
 //  list    {kicker, title, items:[[t, d]...]}      lista curta (máx. 4)
-//  cta     {title, em, text}                       chamada final: "Écrivez SITE en message"
+//  cta     {title, em, text}                       chamada final: "Commentez « SITE »" (a automação da Meta manda a mensagem)
 // shot = caminho de um print de tools/shots.js (social/shots/<cliente>/m-*.png ou d-*.png), relativo ao spec.
 // Texto: **negrito** e *destaque* (cor de destaque).
 const fs = require('fs'), path = require('path');
@@ -25,7 +25,7 @@ const T = {
   'drt-blue': { bg: '#1D44D6', bg2: '#2f57f0', ink: '#FFFFFF', soft: '#DCE3FF', acc: '#D4FF3A', btn: '#D4FF3A', btnInk: '#0A0A0A', display: "'A'", dw: 900, stretch: '62%', up: true, track: '-.01em', em: "'A'", emStyle: 'normal' },
   'drt-paper':{ bg: '#F6F7F7', bg2: '#e6e9ea', ink: '#0B1A21', soft: '#3b5664', acc: '#1D44D6', btn: '#0B1A21', btnInk: '#F6F7F7', display: "'A'", dw: 900, stretch: '62%', up: true, track: '-.01em', em: "'A'", emStyle: 'normal' },
 };
-const md = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\n/g, '<br>');
+const md = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/&lt;br>/g, '<br>').replace(/\n/g, '<br>');
 function css(t) { return `
 @font-face{font-family:A;src:url(${FD}archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
 @font-face{font-family:G;src:url(${FD}gloock.woff2)}
@@ -81,8 +81,8 @@ function slide(s, t, base, i, n) {
       + `<div class="browser" style="left:72px;top:${s.top || 560}px;width:936px"><div class="bar"><i></i><i></i><i></i></div><img src="${img(s.shot, base)}"></div>`; break;
     case 'list': b = `${k}<h1 data-fit style="position:absolute;left:72px;right:72px;top:122px;font-size:${s.size || (t.up ? 120 : 92)}px">${md(s.title)}</h1>`
       + `<div style="position:absolute;left:72px;right:72px;top:${s.top || 470}px;display:grid;gap:34px">` + s.items.map((it, j) => `<div style="display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:baseline;border-top:3px solid ${t.ink}22;padding-top:26px"><div style="font:${t.dw} 64px/1 ${t.display};font-stretch:${t.stretch || '100%'};color:${t.acc}">${j + 1}</div><div><div style="font:700 40px/1.15 B;color:${t.ink}">${md(it[0])}</div>${it[1] ? `<div class="txt" style="font-size:28px;margin-top:8px">${md(it[1])}</div>` : ''}</div></div>`).join('') + '</div>'; break;
-    case 'cta': b = `<div class="glow"></div><div class="k">${md(s.kicker || 'Votre commerce, maintenant')}</div><h1 data-fit style="position:absolute;left:66px;right:66px;top:150px;font-size:${s.size || (t.up ? 150 : 116)}px">${md(s.title || 'Écrivez')} <em>${md(s.em || '« SITE »')}</em><br>${md(s.title2 || 'en message.')}</h1>`
-      + `<div class="txt" style="position:absolute;left:72px;right:200px;top:${s.textTop || 720}px;font-size:36px">${md(s.text || 'Je regarde votre présence en ligne et je vous dis, simplement, ce qui vous fait perdre des clients.')}</div>`
+    case 'cta': b = `<div class="glow"></div><div class="k">${md(s.kicker || 'Votre commerce, maintenant')}</div><h1 data-fit style="position:absolute;left:66px;right:66px;top:150px;font-size:${s.size || (t.up ? 150 : 116)}px">${md(s.title || 'Commentez')}<br><em>${md(s.em || '« SITE »')}</em></h1>`
+      + `<div class="txt" style="position:absolute;left:72px;right:200px;top:${s.textTop || 720}px;font-size:36px">${md(s.text || 'Je vous envoie un message, je regarde votre présence en ligne et je vous dis, simplement, ce qui vous fait perdre des clients.')}</div>`
       + `<div style="position:absolute;left:72px;bottom:150px"><span class="pill" style="font-size:32px;padding:28px 42px">@drtcreation · drtcreation.com</span></div>`; break;
     default: throw new Error('kind? ' + s.kind);
   }

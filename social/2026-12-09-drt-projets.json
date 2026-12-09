@@ -1,0 +1,51 @@
+{
+"date": "2026-12-09T18:55:00",
+"theme": "drt-paper",
+"caption": "Création de site à Bruxelles : 4 commerces de Saint-Gilles, 4 outils sur mesure. ✨\n\nUn restaurant de sushi, un barbier, une boutique de fête et un institut de beauté. Chacun a un site à son image, pensé pour faire venir ses clients.\n\nLequel ressemble le plus à votre commerce ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #commercelocal #commercebruxelles #siteinternet #creationsiteweb #sitewebbruxelles #entrepreneurbelge #petitcommerce #drtcreation",
+"slides": [
+{
+"kind": "hook",
+"kicker": "Projets · Saint-Gilles",
+"title": "Ils ont choisi",
+"em": "leur propre site.",
+"sub": "Quatre commerces de Saint-Gilles. **Glissez pour voir.**",
+"shot": "shots/belle/m-home.png",
+"tilt": 6
+},
+{
+"kind": "phone",
+"theme": "agito",
+"kicker": "Agito Sushi · restaurant",
+"title": "Commande, cuisine, livraison.",
+"text": "Un seul système, **sans plateforme** qui prend une commission.",
+"shot": "shots/agito/m-home.png"
+},
+{
+"kind": "phone",
+"theme": "marcola",
+"kicker": "Marcola · barbier",
+"title": "Réserver en une minute.",
+"text": "Un site et une app sur l’**App Store** et **Google Play**.",
+"shot": "shots/marcola/m-home.png"
+},
+{
+"kind": "phone",
+"theme": "belle",
+"kicker": "Belle Studio · institut",
+"title": "« Ouvert » en direct.",
+"text": "Neuf soins, réservation sur **Planity** et **WhatsApp**.",
+"shot": "shots/belle/m-infos.png"
+},
+{
+"kind": "number",
+"theme": "drt-lime",
+"kicker": "Big Festa & Co · boutique de fête",
+"num": "3",
+"label": "sites connectés pour une seule marque.",
+"sub": "Un site vitrine et **deux boutiques en ligne** : ballons et pâtisserie."
+},
+{
+"kind": "cta"
+}
+]
+}

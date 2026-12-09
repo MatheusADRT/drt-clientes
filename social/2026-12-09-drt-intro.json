@@ -1,0 +1,48 @@
+{
+"date": "2026-12-09T18:50:00",
+"theme": "drt-blue",
+"caption": "Site internet pour commerce à Bruxelles : je crée l’outil qui fait venir vos clients. 👋\n\nJe suis Matheus, de DRT Creation. Sites, réservation et commande en ligne, apps et tableaux de bord, pour les restaurants, barbiers, instituts et boutiques de Bruxelles.\n\nVotre commerce, il est où aujourd’hui : seulement sur Instagram, ou aussi sur Google ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #commercelocal #commercebruxelles #siteinternet #creationsiteweb #sitewebbruxelles #entrepreneurbelge #petitcommerce #drtcreation",
+"slides": [
+{
+"kind": "hook",
+"kicker": "DRT Creation · Bruxelles",
+"title": "Sites, apps et boutiques",
+"em": "pour les commerces de Bruxelles.",
+"size": 138,
+"sub": "Restaurants, barbiers, instituts, boutiques : je crée **l’outil qui fait venir vos clients**."
+},
+{
+"kind": "list",
+"kicker": "Ce que je fais",
+"title": "Ce que je fais.",
+"items": [
+[
+"Sites internet",
+"Pensés pour le téléphone et pour Google."
+],
+[
+"Réservation et commande en ligne",
+"Vos clients réservent ou commandent seuls, 24 h/24."
+],
+[
+"Apps et tableaux de bord",
+"Agenda, caisse, cuisine, livreurs."
+],
+[
+"En 3 à 5 langues",
+"Comme la clientèle de Bruxelles."
+]
+]
+},
+{
+"kind": "number",
+"kicker": "Déjà en ligne",
+"num": "4",
+"label": "commerces de Saint-Gilles qui tournent avec nos outils.",
+"sub": "Agito Sushi, Marcola Barbershop, Big Festa & Co et Belle Studio."
+},
+{
+"kind": "cta"
+}
+]
+}

@@ -1,0 +1,49 @@
+{
+"date": "2026-12-10T19:00:00",
+"theme": "agito",
+"caption": "Site de commande pour restaurant à Bruxelles : 0 % de commission sur chaque commande. 🍣\n\nCette semaine, je vous montre Agito Sushi, le restaurant de sushi brésilien de Saint-Gilles. Les clients commandent sur le site du restaurant, pas sur une plateforme.\n\n→ Paiement en ligne ou en espèces\n→ La cuisine fixe l’heure, le livreur reçoit la course sur son téléphone\n→ Le client suit tout en direct\n\nEt chez vous, les commandes passent encore par téléphone ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #restaurantbruxelles #sushibruxelles #commandeenligne #livraisonbruxelles #restaurateur #siteinternet #creationsiteweb #drtcreation",
+"slides": [
+{
+"kind": "number",
+"kicker": "Projet · Agito Sushi",
+"num": "0",
+"unit": "%",
+"label": "de commission sur chaque commande.",
+"sub": "Les clients commandent sur le site du restaurant, **pas sur une plateforme**.",
+"shot": "shots/agito/m-home.png"
+},
+{
+"kind": "list",
+"kicker": "Du clic à la porte",
+"title": "Un seul système.",
+"items": [
+[
+"Le client commande sur le site",
+"Photos, suppléments et combos."
+],
+[
+"Il paie comme il veut",
+"Carte, Bancontact, Apple Pay ou espèces."
+],
+[
+"La cuisine fixe l’heure",
+"Le livreur reçoit la course sur son téléphone."
+],
+[
+"Le client suit tout en direct",
+"Chaque étape, jusqu’à sa porte."
+]
+]
+},
+{
+"kind": "number",
+"kicker": "Pour tout le monde",
+"num": "3",
+"label": "langues : portugais, français et anglais.",
+"sub": "Livraison ou à emporter, **tout de suite ou programmé**."
+},
+{
+"kind": "cta"
+}
+]
+}

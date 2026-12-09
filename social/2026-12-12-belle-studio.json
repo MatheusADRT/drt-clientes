@@ -1,0 +1,42 @@
+{
+"date": "2026-12-12T19:00:00",
+"theme": "belle",
+"caption": "Site pour institut de beauté à Bruxelles : elle réserve, même à 23 h. 💅\n\nCette semaine, je vous montre Belle Studio, l’institut de beauté de Saint-Gilles. Un site en trois langues, une page pour chaque soin, et la réservation en ligne 24 h/24.\n\nVos clientes peuvent réserver chez vous en dehors des heures d’ouverture ? 👇\n\n💬 Commentez « SITE » : je vous envoie un message, je regarde votre présence en ligne et je vous dis ce qui vous fait perdre des clients.\n\n#bruxelles #brussels #saintgilles #institutdebeaute #institutbruxelles #manucurebruxelles #extensionsdecils #beautebruxelles #siteinternet #creationsiteweb #drtcreation",
+"slides": [
+{
+"kind": "hook",
+"kicker": "Projet · Belle Studio",
+"title": "Elle réserve.",
+"em": "Même à 23 h.",
+"sub": "Un site qui prend les rendez-vous **pendant que l’institut dort**.",
+"shot": "shots/belle/m-home.png",
+"tilt": 6
+},
+{
+"kind": "phone",
+"kicker": "01 · Les infos",
+"title": "« Ouvert » en direct.",
+"text": "Horaires, adresse, carte et itinéraire : **tout de suite**, sans chercher.",
+"shot": "shots/belle/m-infos.png"
+},
+{
+"kind": "number",
+"kicker": "02 · La réservation",
+"num": "24h",
+"unit": "/24",
+"label": "réservation en ligne sur Planity.",
+"sub": "Et **WhatsApp** en un geste, sur chaque page.",
+"size": 300
+},
+{
+"kind": "number",
+"kicker": "03 · Google",
+"num": "9",
+"label": "soins, une page pour chacun.",
+"sub": "Pour ressortir sur Google quand on cherche **« manucure Saint-Gilles »**, en français, anglais et portugais."
+},
+{
+"kind": "cta"
+}
+]
+}
